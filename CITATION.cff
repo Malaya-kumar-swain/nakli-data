@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Nakli-Data: safe fake Indian personal data, labelled for testing PII detectors"
+authors:
+  - family-names: "Swain"
+    given-names: "Malaya Kumar"
+version: "0.1.0"
+date-released: "2026-11-13"
+license: Apache-2.0
+repository-code: "https://github.com/Malaya-kumar-swain/nakli-data"
+url: "https://pypi.org/project/nakli-data/"
+keywords:
+  - "synthetic data"
+  - "PII detection"
+  - "Aadhaar"
+  - "DPDP"
+  - "Indic languages"
