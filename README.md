@@ -4,7 +4,7 @@
 
 Realistic bank chats, KYC requests and call-centre notes in English, Hindi, Hinglish and Odia, with fake Aadhaar, PAN, GSTIN, UPI, IFSC, phone, email and PIN code values inside. Every value is labelled with its exact position, so you can measure what your privacy tool catches and what it misses.
 
-[![PyPI](https://img.shields.io/pypi/v/nakli-data)](https://pypi.org/project/nakli-data/) ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-Apache--2.0-green) ![deps](https://img.shields.io/badge/core%20dependencies-0-brightgreen)
+[![PyPI](https://img.shields.io/pypi/v/nakli-data)](https://pypi.org/project/nakli-data/) ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-Apache--2.0-green) ![deps](https://img.shields.io/badge/core%20dependencies-0-brightgreen) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Malaya-kumar-swain/nakli-data/blob/main/nakli_data_demo.ipynb)
 
 *Nakli* (नकली) means "fake" in Hindi.
 
@@ -16,6 +16,8 @@ Under India's DPDP Act, teams mask personal data before it reaches logs, analyti
 - **Clean test data hides real-world failures.** Indian users write numbers in their own scripts (२३४५), copy-paste brings invisible characters, and attackers use look-alike letters. A detector that only sees tidy ASCII looks better than it is.
 
 ## 30-second demo
+
+No install needed: [open the notebook in Google Colab](https://colab.research.google.com/github/Malaya-kumar-swain/nakli-data/blob/main/nakli_data_demo.ipynb). It generates the data in the Colab session and scores a detector on it.
 
 ```bash
 pip install nakli-data
