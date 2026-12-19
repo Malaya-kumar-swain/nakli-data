@@ -118,6 +118,10 @@ You can also score from the command line with `nakli score --detector mypackage.
 - [Kavach-Eval](https://github.com/Malaya-kumar-swain/kavach-eval): prompt-injection and data-leak tests in Indian languages
 - [Agent-Pariksha](https://github.com/Malaya-kumar-swain/agent-pariksha): reliability tests for AI agents that take actions
 
+## Author
+
+Built by **Malaya Kumar Swain**, Senior Technical Manager (AI) in Bengaluru, working on agentic and voice AI and Responsible AI. · [Website](https://malayakumarswain.com) · [LinkedIn](https://www.linkedin.com/in/malayakumarswain)
+
 ## License
 
 Apache-2.0
